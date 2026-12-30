@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MetricWealth — Quantitative Wealth &amp; Treasury Management</title>
+  <meta name="description" content="MetricWealth combines institutional-grade portfolio analytics, automated tax-loss harvesting, and high-yield treasury management for modern capital." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="MetricWealth Home">
+        <img src="assets/logo.svg" alt="" class="brand-logo" width="32" height="32" />
+        <span class="brand-name">Metric<span>Wealth</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#platform">Platform</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#security">Security</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost" data-open-modal="demo">Client Login</button>
+        <button type="button" class="btn btn-primary" data-open-modal="access">Request Access</button>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            Institutional-Grade Wealth Infrastructure
+          </div>
+          <h1>Precision capital management, engineered by metrics.</h1>
+          <p class="hero-subtitle">
+            MetricWealth unifies automated portfolio optimization, continuous tax-loss harvesting, and
+            high-yield corporate treasury in a single transparent platform.
+          </p>
+          <div class="hero-cta">
+            <button type="button" class="btn btn-primary btn-lg" data-open-modal="access">Start Investing</button>
+            <a href="#calculator" class="btn btn-outline btn-lg">Model Your Growth</a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-stat">
+              <strong class="mono">$4.8B+</strong>
+              <span>Assets Tracked</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-stat">
+              <strong class="mono">99.99%</strong>
+              <span>Platform Uptime</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-stat">
+              <strong class="mono">+1.42%</strong>
+              <span>Avg. Tax Alpha / Yr</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Dashboard Preview Card -->
+        <div class="hero-card" aria-label="Sample Portfolio Performance Card">
+          <div class="card-top">
+            <div>
+              <span class="card-label">COMPOSITE PORTFOLIO</span>
+              <div class="card-value mono">$1,284,950.00</div>
+            </div>
+            <span class="badge-positive mono">+14.8% YTD</span>
+          </div>
+
+          <div class="mini-chart-wrap">
+            <svg viewBox="0 0 400 150" class="mini-chart" role="img" aria-label="Portfolio upward performance chart">
+              <defs>
+                <linearGradient id="heroChartGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#10b981" stop-opacity="0.35" />
+                  <stop offset="100%" stop-color="#10b981" stop-opacity="0.0" />
+                </linearGradient>
+              </defs>
+              <path d="M0,128 C45,122 70,105 110,108 C150,111 175,80 215,74 C255,68 285,48 325,38 C355,30 380,18 400,14 L400,150 L0,150 Z" fill="url(#heroChartGrad)" />
+              <path d="M0,128 C45,122 70,105 110,108 C150,111 175,80 215,74 C255,68 285,48 325,38 C355,30 380,18 400,14" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" />
+              <circle cx="400" cy="14" r="4.5" fill="#10b981" />
+            </svg>
+          </div>
+
+          <div class="card-metrics">
+            <div class="metric-item">
+              <span>Sharpe Ratio</span>
+              <strong class="mono">1.84</strong>
+            </div>
+            <div class="metric-item">
+              <span>Treasury Yield</span>
+              <strong class="mono">5.15% APY</strong>
+            </div>
+            <div class="metric-item">
+              <span>Tax Harvested</span>
+              <strong class="mono text-emerald">$18,420</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partner / Benchmark Strip -->
+    <section class="strip">
+      <div class="container strip-inner">
+        <span class="strip-label">BUILT ON INSTITUTIONAL INFRASTRUCTURE</span>
+        <div class="strip-logos">
+          <span>SOC 2 TYPE II</span>
+          <span>256-BIT AES</span>
+          <span>SIPC CUSTODY</span>
+          <span>FIX PROTOCOL</span>
+          <span>ISO 27001</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Platform Section -->
+    <section class="section" id="platform">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">THE PLATFORM</span>
+          <h2>One operating system for every dollar.</h2>
+          <p>Switch between core modules to see how MetricWealth automates execution, risk control, and yield.</p>
+        </div>
+
+        <div class="platform-shell">
+          <div class="platform-tabs" role="tablist" aria-label="Platform capabilities">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="analytics">
+              <span class="tab-title">Portfolio Analytics</span>
+              <span class="tab-desc">Real-time factor exposure, drawdown telemetry, and automated rebalancing.</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tax">
+              <span class="tab-title">Tax-Loss Harvesting</span>
+              <span class="tab-desc">Daily wash-sale-safe lot scanning that turns volatility into after-tax alpha.</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="treasury">
+              <span class="tab-title">Treasury &amp; Cash Yield</span>
+              <span class="tab-desc">Direct T-Bill ladders and overnight liquidity sweeps with same-day wires.</span>
+            </button>
+          </div>
+
+          <div class="platform-panel" id="platformPanel">
+            <div class="panel-header">
+              <div>
+                <span class="panel-kicker mono" id="panelKicker">MODULE // ANALYTICS_ENGINE</span>
+                <h3 id="panelTitle">Real-Time Factor &amp; Risk Telemetry</h3>
+              </div>
+              <span class="panel-badge mono" id="panelBadge">LIVE REBALANCING</span>
+            </div>
+            <p class="panel-copy" id="panelCopy">
+              Track net exposure across equities, fixed income, and alternatives with sub-second drift alerts.
+              MetricWealth automatically rebalances positions when allocation bands cross your custom thresholds.
+            </p>
+            <div class="panel-stats" id="panelStats">
+              <div class="stat-box">
+                <span>Tracking Error</span>
+                <strong class="mono">0.18%</strong>
+              </div>
+              <div class="stat-box">
+                <span>Rebalance Latency</span>
+                <strong class="mono">&lt; 250ms</strong>
+              </div>
+              <div class="stat-box">
+                <span>Asset Classes</span>
+                <strong class="mono">14 Global</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Wealth Projection Calculator -->
+    <section class="section section-alt" id="calculator">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">PROJECTION ENGINE</span>
+          <h2>Model your compounded wealth trajectory.</h2>
+          <p>Adjust your capital inputs and strategy profile to preview long-term net-of-fee projections.</p>
+        </div>
+
+        <div class="calc-grid">
+          <form class="calc-controls" id="calcForm" onsubmit="return false;">
+            <div class="control-group">
+              <div class="control-label">
+                <label for="initialDeposit">Initial Capital</label>
+                <span class="mono" id="initialDepositOut">$100,000</span>
+              </div>
+              <input type="range" id="initialDeposit" min="10000" max="2000000" step="10000" value="100000" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <label for="monthlyContribution">Monthly Contribution</label>
+                <span class="mono" id="monthlyContributionOut">$2,500</span>
+              </div>
+              <input type="range" id="monthlyContribution" min="0" max="25000" step="250" value="2500" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <label for="horizonYears">Investment Horizon</label>
+                <span class="mono" id="horizonYearsOut">15 Years</span>
+              </div>
+              <input type="range" id="horizonYears" min="3" max="35" step="1" value="15" />
+            </div>
+
+            <div class="control-group">
+              <span class="control-title">Strategy Profile</span>
+              <div class="strategy-pills" role="radiogroup" aria-label="Strategy profile">
+                <button type="button" class="pill-btn" data-rate="0.052" data-name="Conservative">
+                  Conservative <span class="mono">5.2%</span>
+                </button>
+                <button type="button" class="pill-btn active" data-rate="0.084" data-name="Balanced">
+                  Balanced <span class="mono">8.4%</span>
+                </button>
+                <button type="button" class="pill-btn" data-rate="0.112" data-name="Growth">
+                  Growth <span class="mono">11.2%</span>
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <div class="calc-output">
+            <div class="calc-summary">
+              <div>
+                <span class="card-label">PROJECTED PORTFOLIO VALUE</span>
+                <div class="projected-total mono" id="projectedTotal">$1,164,820</div>
+              </div>
+              <span class="strategy-tag mono" id="strategyTag">Balanced • 8.4% APY</span>
+            </div>
+
+            <div class="calc-chart-wrap">
+              <svg viewBox="0 0 520 200" class="calc-chart" id="calcChart" role="img" aria-label="Projected wealth growth chart">
+                <defs>
+                  <linearGradient id="calcAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#10b981" stop-opacity="0.38" />
+                    <stop offset="100%" stop-color="#10b981" stop-opacity="0.02" />
+                  </linearGradient>
+                </defs>
+                <path id="calcAreaPath" d="" fill="url(#calcAreaGrad)" />
+                <path id="calcLinePath" d="" fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round" />
+                <path id="calcPrincipalPath" d="" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="5 5" />
+              </svg>
+            </div>
+
+            <div class="calc-breakdown">
+              <div class="breakdown-item">
+                <span class="dot dot-slate"></span>
+                <div>
+                  <small>Total Principal</small>
+                  <strong class="mono" id="totalPrincipalOut">$550,000</strong>
+                </div>
+              </div>
+              <div class="breakdown-item">
+                <span class="dot dot-emerald"></span>
+                <div>
+                  <small>Compounded Returns</small>
+                  <strong class="mono text-emerald" id="totalReturnsOut">$614,820</strong>
+                </div>
+              </div>
+            </div>
+            <p class="calc-disclaimer">Hypothetical projection for illustrative purposes only. Past performance does not guarantee future results.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="section" id="solutions">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">SOLUTIONS</span>
+          <h2>Tailored for every stage of capital.</h2>
+        </div>
+
+        <div class="cards-grid">
+          <article class="feature-card">
+            <div class="icon-box">01</div>
+            <h3>Private Wealth</h3>
+            <p>Direct indexing, automated tax-loss harvesting, and personalized risk bands built for high-earning individuals.</p>
+            <ul class="check-list">
+              <li>Custom ESG &amp; sector exclusions</li>
+              <li>Automated dividend reinvestment</li>
+              <li>Dedicated quantitative advisor</li>
+            </ul>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-box">02</div>
+            <h3>Corporate Treasury</h3>
+            <p>Put idle operating cash to work in laddered U.S. Treasury bills with institutional custody and instant reporting.</p>
+            <ul class="check-list">
+              <li>Same-day ACH &amp; Fedwire liquidity</li>
+              <li>Multi-entity role permissions</li>
+              <li>ERP-ready monthly audit exports</li>
+            </ul>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-box">03</div>
+            <h3>Family Offices</h3>
+            <p>Consolidated multi-custodian reporting, private market pacing models, and API access for custom workflows.</p>
+            <ul class="check-list">
+              <li>Unified K-1 &amp; tax lot tracking</li>
+              <li>Custom benchmark attribution</li>
+              <li>REST &amp; FIX API integrations</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security Section -->
+    <section class="section section-alt" id="security">
+      <div class="container security-grid">
+        <div>
+          <span class="section-tag">SECURITY &amp; CUSTODY</span>
+          <h2>Bank-grade protection, verified continuously.</h2>
+          <p class="security-lead">
+            Your assets are held in segregated accounts at qualified, SIPC-insured custodians. MetricWealth never
+            commingles client funds and enforces hardware-backed multi-factor authentication on every transfer.
+          </p>
+          <div class="security-badges">
+            <div class="sec-item">
+              <strong>SOC 2 Type II</strong>
+              <span>Audited annually by independent security assessors.</span>
+            </div>
+            <div class="sec-item">
+              <strong>AES-256 &amp; TLS 1.3</strong>
+              <span>End-to-end encryption at rest and in transit.</span>
+            </div>
+            <div class="sec-item">
+              <strong>SIPC Protection</strong>
+              <span>Up to $500,000 per account including $250,000 cash.</span>
+            </div>
+            <div class="sec-item">
+              <strong>Immutable Audit Logs</strong>
+              <span>Every trade, rebalance, and permission change is signed.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="terminal-card" aria-label="Security Telemetry Status">
+          <div class="terminal-bar">
+            <span></span><span></span><span></span>
+            <small class="mono">security-monitor.metricwealth.io</small>
+          </div>
+          <pre class="mono terminal-body"><code>$ metricwealth audit --status
+[OK] Custody Segregation .... VERIFIED (SIPC/DTC)
+[OK] Encryption Suite ....... AES-256-GCM / TLS 1.3
+[OK] Key Rotation ........... 24h Automated HSM
+[OK] Wash-Sale Guard ........ ACTIVE (30-day window)
+[OK] Real-Time Anomaly ...... 0 threats detected</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">TRANSPARENT PRICING</span>
+          <h2>Aligned with your net returns.</h2>
+          <p>No hidden spreads, no commission markups, and no lock-up periods.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <span class="tier-name">Core</span>
+            <div class="tier-price mono">0.20%<span>/yr</span></div>
+            <p class="tier-desc">For individuals starting automated portfolio management.</p>
+            <ul class="check-list">
+              <li>$10,000 minimum balance</li>
+              <li>Automated rebalancing</li>
+              <li>Tax-loss harvesting</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-block" data-open-modal="access">Get Started</button>
+          </div>
+
+          <div class="price-card featured">
+            <div class="popular-pill">MOST POPULAR</div>
+            <span class="tier-name">Private Client</span>
+            <div class="tier-price mono">0.15%<span>/yr</span></div>
+            <p class="tier-desc">For high-net-worth portfolios and direct indexing.</p>
+            <ul class="check-list">
+              <li>$250,000 minimum balance</li>
+              <li>Direct indexing &amp; custom tilts</li>
+              <li>Dedicated quantitative advisor</li>
+            </ul>
+            <button type="button" class="btn btn-primary btn-block" data-open-modal="access">Request Access</button>
+          </div>
+
+          <div class="price-card">
+            <span class="tier-name">Institutional</span>
+            <div class="tier-price mono">Custom</div>
+            <p class="tier-desc">For corporate treasuries and multi-entity family offices.</p>
+            <ul class="check-list">
+              <li>$2M+ assets under management</li>
+              <li>T-Bill ladder &amp; cash sweeps</li>
+              <li>FIX / REST API &amp; SLA</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-block" data-open-modal="demo">Contact Sales</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+      <div class="container cta-inner">
+        <div>
+          <h2>Ready to upgrade how your capital compounds?</h2>
+          <p>Open a MetricWealth account in minutes or schedule an institutional walkthrough.</p>
+        </div>
+        <button type="button" class="btn btn-primary btn-lg" data-open-modal="access">Request Early Access</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="brand">
+          <img src="assets/logo.svg" alt="" class="brand-logo" width="28" height="28" />
+          <span class="brand-name">Metric<span>Wealth</span></span>
+        </a>
+        <p class="footer-note">
+          MetricWealth Financial Technologies Inc. Quantitative portfolio analytics, automated tax optimization, and
+          treasury management.
+        </p>
+      </div>
+
+      <div>
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="#platform">Portfolio Analytics</a></li>
+          <li><a href="#platform">Tax-Loss Harvesting</a></li>
+          <li><a href="#calculator">Projection Engine</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#solutions">Solutions</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@metricwealth.io">hello@metricwealth.io</a></li>
+          <li><span>New York • London • Nairobi</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; <span id="yearNow"></span> MetricWealth Financial Technologies Inc. All rights reserved.</span>
+      <span>Investing involves risk, including possible loss of principal.</span>
+    </div>
+  </footer>
+
+  <!-- Request Access / Demo Modal -->
+  <div class="modal-backdrop" id="accessModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <span class="section-tag" id="modalTag">EARLY ACCESS</span>
+      <h3 id="modalTitle">Request your MetricWealth account</h3>
+      <p class="modal-subtitle" id="modalSubtitle">Enter your details and our onboarding team will send your workspace invite.</p>
+
+      <form id="modalForm" class="modal-form">
+        <label>
+          Full Name
+          <input type="text" name="name" placeholder="Jordan Taylor" required />
+        </label>
+        <label>
+          Work or Personal Email
+          <input type="email" name="email" placeholder="jordan@company.com" required />
+        </label>
+        <label>
+          Account Type
+          <select name="accountType">
+            <option value="Private Wealth">Private Wealth</option>
+            <option value="Corporate Treasury">Corporate Treasury</option>
+            <option value="Family Office">Family Office</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Submit Request</button>
+      </form>
+      <div class="modal-success" id="modalSuccess" hidden>
+        <div class="success-icon">&#10003;</div>
+        <h4>Request received</h4>
+        <p>We've reserved your spot in the MetricWealth onboarding queue and sent confirmation details to your email.</p>
+        <button type="button" class="btn btn-outline" id="modalDone">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
